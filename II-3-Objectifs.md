@@ -23,8 +23,11 @@ h1. Objectifs
 
 Question : Le trio (BreaKmer, Genome Strip 2.0 et SeekSV) est une liste d'attente dans laquelle on ira piocher si l'un entre Lumpy ou MetaSV n'st pas meilleur que BreakDancer ou Pindel. Si j'ai un moment où quelque chose d'assez lourd tourne avec Lumpy ou MetaSv, je pensais voir si (BreaKmer, Genome Strip 2.0 et SeekSV) arrivent à donner des sorties histoire d'avoir une liste d'attente valable au moins. Dites moi si c'est une bonne décision ou si ce n'est vraiment pas la peine. 
 
+# Planification : 
 
+* gant_prev_v1.png - Gantt prévisionnel pour l'intégration des outils de détection de SV sur 2nd Gen data (105,417 ko) Amad Diouf, 02/05/2018 
 
+*Outils de détection des SV testés : pour chaque outil ici, on rapporte la documentation des auteurs
 
 
 
