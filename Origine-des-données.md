@@ -1,4 +1,4 @@
-h1. Origine des données
+# I-Origine des données
 
 Le riz asiatique (Oryza sativa) : -> deux sous-espèces sont : Oryza sativa ssp japonica et Oryza sativa ssp indica (qui a + de gènes). Dans le cadre du stagede Laura, deux variétés de riz ont été utilisées : Nipponbare (japonica) et Kasalath (indica).
 donc nomm cpmlet de ntre genome : Oryza sativa ssp indica var Kasalath.
