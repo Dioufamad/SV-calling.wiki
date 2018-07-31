@@ -29,5 +29,11 @@ Question : Le trio (BreaKmer, Genome Strip 2.0 et SeekSV) est une liste d'attent
 
 *Outils de détection des SV testés : pour chaque outil ici, on rapporte la documentation des auteurs
 
-
-
+# Liste des outils à tester
+Lumpy
+MetaSV
+Pindel
+BreakDancer
+BreaKmer
+Genome STRiP 2.0
+Seeksv
