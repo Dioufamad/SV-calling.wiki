@@ -32,13 +32,13 @@ Question : Le trio (BreaKmer, Genome Strip 2.0 et SeekSV) est une liste d'attent
 * 1-comprendre le pangénome (core + dispensable)
  - voir le private genome.exemples
  - voir le dispensable genome. exemples de phenotypes
-2-voir quelques outils sv callers
-3-voir le pangenome appliqué aux plantes
-4 - Exemples d'impact du dispensable-genome: chez le pavot, des expressions chez un allele ayant des insertions occsionant des variants; chez le blé cela existe. voir plus dexemples comme cela et en marteler dans une partie
-5 - toujours finir les exemples mrtelés par  celui ou ceux sur le riz
-6 - si on a des genomes on va faire de l'aanotation pour detection des genes ou familles de genes
-7 - mettre une table des outils dans tout le document selon un ordre des analyses effectuées
-8 - trouver les noms complets de toutes les abbrév et les mettre en pied de page
+* 2-voir quelques outils sv callers
+* 3-voir le pangenome appliqué aux plantes
+* 4 - Exemples d'impact du dispensable-genome: chez le pavot, des expressions chez un allele ayant des insertions occsionant des variants; chez le blé cela existe. voir plus dexemples comme cela et en marteler dans une partie
+* 5 - toujours finir les exemples mrtelés par  celui ou ceux sur le riz
+* 6 - si on a des genomes on va faire de l'aanotation pour detection des genes ou familles de genes
+* 7 - mettre une table des outils dans tout le document selon un ordre des analyses effectuées
+* 8 - trouver les noms complets de toutes les abbrév et les mettre en pied de page
 
 # Liste des outils à tester
 Lumpy
